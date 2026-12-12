@@ -143,3 +143,6 @@ dialog:not(.film) article{overflow-wrap:anywhere}
  dialog[open].dismissing:not(.film)::backdrop{animation:screen-in .17s reverse both}
  @keyframes card-out{to{opacity:0;transform:translateY(10px) scale(.985)}}
 }
+.film .loadingFilm{pointer-events:auto;width:max-content;max-width:90vw;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}
+.loadingFilm button{font-size:14px;padding:8px 12px;background:#ffe2dc;color:#471b33}
+.film.returning .loadingFilm{display:none}
