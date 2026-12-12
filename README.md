@@ -2,7 +2,16 @@
 
 哪怕隔着好几座城市，我们也能一起装饰同一棵圣诞树。每写下一句祝福，枝头就多一件小挂饰。点开一颗玻璃球、一封小信或一颗星星，看看谁在这个冬天留下了什么心愿。
 
-**[打开星愿树，挂上你的祝福 →](https://sleeping-cat3.github.io/christmas-tree/)**
+## 三种打开方式
+
+1. **在线访问**　用手机或电脑点击 [打开星愿树](https://sleeping-cat3.github.io/christmas-tree/)，无需下载。
+2. **手机扫码**　用微信「扫一扫」扫描下方二维码。如果正在手机上看，点开图片后长按识别。
+
+   <a href="https://sleeping-cat3.github.io/christmas-tree/"><img src="./star-pages-qr.png" alt="扫码打开圣诞星愿树" width="180" height="180"></a>
+
+3. **电脑本地打开**　[下载完整压缩包](https://github.com/Sleeping-cat3/christmas-tree/archive/refs/heads/main.zip)，解压后打开 `christmas-tree-main` 文件夹，双击 `index.html`。请把视频、音乐和字体文件保留在原位置。
+
+三种方式都通往同一棵树。本地打开也可以看动画、听音乐，读取和发送大家的祝福需要联网。
 
 ## 一起装饰这棵树
 
