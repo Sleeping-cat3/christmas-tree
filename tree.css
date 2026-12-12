@@ -1,5 +1,5 @@
-@font-face{font-family:brush;src:url(./mashanzheng.ttf);font-display:swap}
-@font-face{font-family:ink;src:url(./zhimangxing.ttf);font-display:swap}
+@font-face{font-family:brush;src:url(./mashanzheng.woff2);font-display:swap}
+@font-face{font-family:ink;src:url(./zhimangxing.woff2);font-display:swap}
 *{box-sizing:border-box}body{margin:0;background:#08050e;color:#fff1f5;font:16px/1.6 system-ui,"Microsoft Yahei",sans-serif}
 main{height:100dvh;min-height:550px;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 50% 55%,#4c1b35 0,#210e24 41%,transparent 73%),linear-gradient(#0b0715,#140b1d 60%,#07040e)}
 button,a{border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;color:inherit;background:none;font:inherit;text-decoration:none;padding:10px 16px;border-radius:40px;transition:background .2s,transform .2s}button:hover,a:hover{background:#ffdaed12;transform:translateY(-2px)}button:disabled{opacity:.5;cursor:default}svg{width:19px;height:19px}
@@ -126,3 +126,20 @@ dialog.film{overflow:hidden}
 .bough .thread{width:1px;background:#ffda8c;box-shadow:0 0 2px #61233e}
 .bough .thread:after{width:3px;height:3px;left:-1px;box-shadow:none}
 @media(prefers-reduced-motion:reduce){.tree .pine img,.tree .pine video{transition:none}}
+
+/* Keep background motion off the compositor while the movie fills the screen. */
+.screening:has(.film:not(.returning)) :is(.snow i,.bulbs i,.pendant,.face){animation-play-state:paused}
+.film video{object-fit:contain;display:block}
+.loadingFilm{position:absolute;bottom:16%;left:50%;translate:-50% 0;font-size:14px;pointer-events:none;color:#ffe9ee;background:#200f21ca;border-radius:24px;padding:7px 16px;animation:screen-in .25s .4s both}
+dialog:not(.film){max-height:min(88dvh,calc(100dvh - 24px));overscroll-behavior:contain}
+dialog:not(.film) article{overflow-wrap:anywhere}
+@media(max-width:780px){
+ dialog:not(.film)::backdrop{backdrop-filter:none;background:#090413ad}
+ dialog:not(.film) input,dialog:not(.film) textarea{font-size:16px}
+ .film .close{backdrop-filter:none;top:max(14px,env(safe-area-inset-top))}
+}
+@media(prefers-reduced-motion:no-preference){
+ dialog[open].dismissing:not(.film){animation:card-out .17s ease-in both;pointer-events:none}
+ dialog[open].dismissing:not(.film)::backdrop{animation:screen-in .17s reverse both}
+ @keyframes card-out{to{opacity:0;transform:translateY(10px) scale(.985)}}
+}
