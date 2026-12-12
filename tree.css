@@ -146,3 +146,5 @@ dialog:not(.film) article{overflow-wrap:anywhere}
 .film .loadingFilm{pointer-events:auto;width:max-content;max-width:90vw;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px}
 .loadingFilm button{font-size:14px;padding:8px 12px;background:#ffe2dc;color:#471b33}
 .film.returning .loadingFilm{display:none}
+.filmMusic{position:absolute;left:14px;top:max(14px,env(safe-area-inset-top));z-index:2;padding:0;width:44px;height:44px;border-radius:50%;background:#180917c9;border:1px solid #ffdaed38}
+.film.returning .filmMusic{opacity:0;pointer-events:none}
