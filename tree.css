@@ -116,7 +116,7 @@ dialog.film{overflow:hidden}
 .tree .pine img,.tree .pine video{inset:0;transition:opacity .2s}
 .tree .pine video{opacity:0;mask-image:none}
 .tree .pine.live video{opacity:1}
-.tree .pine.live img{opacity:.18}
+.tree .pine.live img{opacity:0}
 .bauble .jewel{align-self:start;margin-top:4px;width:clamp(15px,5.7cqw,21px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 23%,white 4%,transparent 16%),radial-gradient(ellipse at 52% 92%,#fff9cd,transparent 28%),radial-gradient(circle at 36% 35%,var(--paper),var(--edge) 60%,#713651 84%);box-shadow:inset 0 0 0 1px #fff9cbb0,0 0 6px #ffe2ba80}
 .bauble .jewel:before{content:"";position:absolute;top:-2px;left:35%;width:30%;height:4px;border-radius:1px;background:linear-gradient(90deg,#ad672a,#fff5b3,#b97737)}
 .bauble .jewel:after{content:"✧";position:absolute;inset:0;display:grid;place-items:center;color:#fffceb;font:12px Georgia;text-shadow:0 1px 2px #834449}
