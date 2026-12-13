@@ -63,7 +63,7 @@ input{margin-bottom:10px}
 @media(max-height:740px){footer{gap:4px;bottom:8px}.scene{bottom:26%}.tree{height:340px}}
 @media(prefers-reduced-motion:reduce){.tag,.sample{animation:none}}
 .tree{translate:none;position:relative}
-.tree video{mask-image:radial-gradient(ellipse 54% 54%,black 80%,transparent 99%)}
+.tree video{mask-image:radial-gradient(ellipse 58% 58%,black 87%,transparent 99%)}
 
 @media(max-width:780px){.tree{top:28px}.sample .words{-webkit-line-clamp:1}}
 @media(max-height:740px){footer{bottom:14px}.tree{height:350px}}
